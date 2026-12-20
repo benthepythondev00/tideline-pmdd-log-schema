@@ -1,0 +1,753 @@
+{
+  "schemaVersion": "1.0",
+  "timezone": "UTC",
+  "periodStarts": [
+    "2026-02-03",
+    "2026-03-03",
+    "2026-04-01"
+  ],
+  "entries": [
+    {
+      "date": "2026-02-03",
+      "symptoms": {
+        "irritability": "moderate",
+        "anxiety": "moderate",
+        "crying": "none",
+        "bloating": "none",
+        "fatigue": "moderate",
+        "focus": "mild"
+      },
+      "disruption": 3,
+      "note": "Baseline day"
+    },
+    {
+      "date": "2026-02-04",
+      "symptoms": {
+        "irritability": "moderate",
+        "anxiety": "moderate",
+        "crying": "none",
+        "bloating": "none",
+        "fatigue": "moderate",
+        "focus": "mild"
+      },
+      "disruption": 3,
+      "note": "Baseline day"
+    },
+    {
+      "date": "2026-02-05",
+      "symptoms": {
+        "irritability": "moderate",
+        "anxiety": "moderate",
+        "crying": "none",
+        "bloating": "none",
+        "fatigue": "moderate",
+        "focus": "mild"
+      },
+      "disruption": 3,
+      "note": "Baseline day"
+    },
+    {
+      "date": "2026-02-06",
+      "symptoms": {
+        "irritability": "moderate",
+        "anxiety": "moderate",
+        "crying": "none",
+        "bloating": "none",
+        "fatigue": "moderate",
+        "focus": "mild"
+      },
+      "disruption": 2,
+      "note": "Calm early follicular day"
+    },
+    {
+      "date": "2026-02-07",
+      "symptoms": {
+        "irritability": "moderate",
+        "anxiety": "moderate",
+        "crying": "none",
+        "bloating": "none",
+        "fatigue": "moderate",
+        "focus": "mild"
+      },
+      "disruption": 2,
+      "note": "Calm early follicular day"
+    },
+    {
+      "date": "2026-02-08",
+      "symptoms": {
+        "irritability": "moderate",
+        "anxiety": "moderate",
+        "crying": "none",
+        "bloating": "none",
+        "fatigue": "moderate",
+        "focus": "mild"
+      },
+      "disruption": 1,
+      "note": "Calm early follicular day"
+    },
+    {
+      "date": "2026-02-09",
+      "symptoms": {
+        "irritability": "moderate",
+        "anxiety": "moderate",
+        "crying": "mild",
+        "bloating": "none",
+        "fatigue": "moderate",
+        "focus": "mild"
+      },
+      "disruption": 1,
+      "note": "Calm early follicular day"
+    },
+    {
+      "date": "2026-02-10",
+      "symptoms": {
+        "irritability": "moderate",
+        "anxiety": "moderate",
+        "crying": "none",
+        "bloating": "none",
+        "fatigue": "moderate",
+        "focus": "mild"
+      },
+      "disruption": 1,
+      "note": "Calm early follicular day"
+    },
+    {
+      "date": "2026-02-11",
+      "symptoms": {
+        "irritability": "moderate",
+        "anxiety": "moderate",
+        "crying": "none",
+        "bloating": "none",
+        "fatigue": "moderate",
+        "focus": "mild"
+      },
+      "disruption": 1,
+      "note": "Calm early follicular day"
+    },
+    {
+      "date": "2026-02-12",
+      "symptoms": {
+        "irritability": "moderate",
+        "anxiety": "moderate",
+        "crying": "none",
+        "bloating": "none",
+        "fatigue": "moderate",
+        "focus": "mild"
+      },
+      "disruption": 1,
+      "note": "Calm early follicular day"
+    },
+    {
+      "date": "2026-02-13",
+      "symptoms": {
+        "irritability": "moderate",
+        "anxiety": "moderate",
+        "crying": "none",
+        "bloating": "none",
+        "fatigue": "moderate",
+        "focus": "mild"
+      },
+      "disruption": 2,
+      "note": "Baseline day"
+    },
+    {
+      "date": "2026-02-14",
+      "symptoms": {
+        "irritability": "moderate",
+        "anxiety": "moderate",
+        "crying": "none",
+        "bloating": "none",
+        "fatigue": "moderate",
+        "focus": "mild"
+      },
+      "disruption": 2,
+      "note": "Baseline day"
+    },
+    {
+      "date": "2026-02-15",
+      "symptoms": {
+        "irritability": "moderate",
+        "anxiety": "moderate",
+        "crying": "none",
+        "bloating": "none",
+        "fatigue": "moderate",
+        "focus": "mild"
+      },
+      "disruption": 2,
+      "note": "Baseline day"
+    },
+    {
+      "date": "2026-02-16",
+      "symptoms": {
+        "irritability": "moderate",
+        "anxiety": "moderate",
+        "crying": "none",
+        "bloating": "none",
+        "fatigue": "moderate",
+        "focus": "mild"
+      },
+      "disruption": 2,
+      "note": "Baseline day"
+    },
+    {
+      "date": "2026-02-17",
+      "symptoms": {
+        "irritability": "moderate",
+        "anxiety": "moderate",
+        "crying": "none",
+        "bloating": "none",
+        "fatigue": "moderate",
+        "focus": "mild"
+      },
+      "disruption": 2,
+      "note": "Baseline day"
+    },
+    {
+      "date": "2026-02-18",
+      "symptoms": {
+        "irritability": "moderate",
+        "anxiety": "moderate",
+        "crying": "none",
+        "bloating": "none",
+        "fatigue": "moderate",
+        "focus": "mild"
+      },
+      "disruption": 2,
+      "note": "Baseline day"
+    },
+    {
+      "date": "2026-02-19",
+      "symptoms": {
+        "irritability": "moderate",
+        "anxiety": "moderate",
+        "crying": "none",
+        "bloating": "none",
+        "fatigue": "moderate",
+        "focus": "mild"
+      },
+      "disruption": 2,
+      "note": "Baseline day"
+    },
+    {
+      "date": "2026-02-20",
+      "symptoms": {
+        "irritability": "moderate",
+        "anxiety": "moderate",
+        "crying": "none",
+        "bloating": "none",
+        "fatigue": "moderate",
+        "focus": "mild"
+      },
+      "disruption": 2,
+      "note": "Baseline day"
+    },
+    {
+      "date": "2026-02-21",
+      "symptoms": {
+        "irritability": "moderate",
+        "anxiety": "moderate",
+        "crying": "none",
+        "bloating": "none",
+        "fatigue": "moderate",
+        "focus": "mild"
+      },
+      "disruption": 2,
+      "note": "Baseline day"
+    },
+    {
+      "date": "2026-02-22",
+      "symptoms": {
+        "irritability": "moderate",
+        "anxiety": "moderate",
+        "crying": "none",
+        "bloating": "none",
+        "fatigue": "moderate",
+        "focus": "mild"
+      },
+      "disruption": 2,
+      "note": "Baseline day"
+    },
+    {
+      "date": "2026-02-23",
+      "symptoms": {
+        "irritability": "severe",
+        "anxiety": "severe",
+        "crying": "moderate",
+        "bloating": "mild",
+        "fatigue": "severe",
+        "focus": "moderate"
+      },
+      "disruption": 2,
+      "note": "Baseline day"
+    },
+    {
+      "date": "2026-02-24",
+      "symptoms": {
+        "irritability": "severe",
+        "anxiety": "severe",
+        "crying": "moderate",
+        "bloating": "mild",
+        "fatigue": "severe",
+        "focus": "moderate"
+      },
+      "disruption": 5,
+      "note": "Tension rising before period"
+    },
+    {
+      "date": "2026-02-25",
+      "symptoms": {
+        "irritability": "severe",
+        "anxiety": "severe",
+        "crying": "moderate",
+        "bloating": "mild",
+        "fatigue": "severe",
+        "focus": "moderate"
+      },
+      "disruption": 5,
+      "note": "Tension rising before period"
+    },
+    {
+      "date": "2026-02-26",
+      "symptoms": {
+        "irritability": "severe",
+        "anxiety": "severe",
+        "crying": "moderate",
+        "bloating": "mild",
+        "fatigue": "severe",
+        "focus": "moderate"
+      },
+      "disruption": 5,
+      "note": "Tension rising before period"
+    },
+    {
+      "date": "2026-02-27",
+      "symptoms": {
+        "irritability": "severe",
+        "anxiety": "severe",
+        "crying": "moderate",
+        "bloating": "mild",
+        "fatigue": "severe",
+        "focus": "moderate"
+      },
+      "disruption": 5,
+      "note": "Tension rising before period"
+    },
+    {
+      "date": "2026-02-28",
+      "symptoms": {
+        "irritability": "severe",
+        "anxiety": "severe",
+        "crying": "moderate",
+        "bloating": "mild",
+        "fatigue": "severe",
+        "focus": "moderate"
+      },
+      "disruption": 6,
+      "note": "Hard pre-period day"
+    },
+    {
+      "date": "2026-03-01",
+      "symptoms": {
+        "irritability": "severe",
+        "anxiety": "severe",
+        "crying": "moderate",
+        "bloating": "mild",
+        "fatigue": "severe",
+        "focus": "moderate"
+      },
+      "disruption": 6,
+      "note": "Hard pre-period day"
+    },
+    {
+      "date": "2026-03-02",
+      "symptoms": {
+        "irritability": "severe",
+        "anxiety": "severe",
+        "crying": "moderate",
+        "bloating": "mild",
+        "fatigue": "severe",
+        "focus": "moderate"
+      },
+      "disruption": 6,
+      "note": "Hard pre-period day"
+    },
+    {
+      "date": "2026-03-03",
+      "symptoms": {
+        "irritability": "moderate",
+        "anxiety": "moderate",
+        "crying": "none",
+        "bloating": "none",
+        "fatigue": "moderate",
+        "focus": "mild"
+      },
+      "disruption": 3,
+      "note": "Baseline day"
+    },
+    {
+      "date": "2026-03-04",
+      "symptoms": {
+        "irritability": "moderate",
+        "anxiety": "moderate",
+        "crying": "none",
+        "bloating": "none",
+        "fatigue": "moderate",
+        "focus": "mild"
+      },
+      "disruption": 3,
+      "note": "Baseline day"
+    },
+    {
+      "date": "2026-03-05",
+      "symptoms": {
+        "irritability": "moderate",
+        "anxiety": "moderate",
+        "crying": "none",
+        "bloating": "none",
+        "fatigue": "moderate",
+        "focus": "mild"
+      },
+      "disruption": 3,
+      "note": "Baseline day"
+    },
+    {
+      "date": "2026-03-06",
+      "symptoms": {
+        "irritability": "moderate",
+        "anxiety": "moderate",
+        "crying": "none",
+        "bloating": "none",
+        "fatigue": "moderate",
+        "focus": "mild"
+      },
+      "disruption": 2,
+      "note": "Calm early follicular day"
+    },
+    {
+      "date": "2026-03-07",
+      "symptoms": {
+        "irritability": "moderate",
+        "anxiety": "moderate",
+        "crying": "none",
+        "bloating": "none",
+        "fatigue": "moderate",
+        "focus": "mild"
+      },
+      "disruption": 2,
+      "note": "Calm early follicular day"
+    },
+    {
+      "date": "2026-03-08",
+      "symptoms": {
+        "irritability": "moderate",
+        "anxiety": "moderate",
+        "crying": "none",
+        "bloating": "none",
+        "fatigue": "moderate",
+        "focus": "mild"
+      },
+      "disruption": 1,
+      "note": "Calm early follicular day"
+    },
+    {
+      "date": "2026-03-09",
+      "symptoms": {
+        "irritability": "moderate",
+        "anxiety": "moderate",
+        "crying": "mild",
+        "bloating": "none",
+        "fatigue": "moderate",
+        "focus": "mild"
+      },
+      "disruption": 1,
+      "note": "Calm early follicular day"
+    },
+    {
+      "date": "2026-03-10",
+      "symptoms": {
+        "irritability": "moderate",
+        "anxiety": "moderate",
+        "crying": "none",
+        "bloating": "none",
+        "fatigue": "moderate",
+        "focus": "mild"
+      },
+      "disruption": 1,
+      "note": "Calm early follicular day"
+    },
+    {
+      "date": "2026-03-11",
+      "symptoms": {
+        "irritability": "moderate",
+        "anxiety": "moderate",
+        "crying": "none",
+        "bloating": "none",
+        "fatigue": "moderate",
+        "focus": "mild"
+      },
+      "disruption": 1,
+      "note": "Calm early follicular day"
+    },
+    {
+      "date": "2026-03-12",
+      "symptoms": {
+        "irritability": "moderate",
+        "anxiety": "moderate",
+        "crying": "none",
+        "bloating": "none",
+        "fatigue": "moderate",
+        "focus": "mild"
+      },
+      "disruption": 1,
+      "note": "Calm early follicular day"
+    },
+    {
+      "date": "2026-03-13",
+      "symptoms": {
+        "irritability": "moderate",
+        "anxiety": "moderate",
+        "crying": "none",
+        "bloating": "none",
+        "fatigue": "moderate",
+        "focus": "mild"
+      },
+      "disruption": 2,
+      "note": "Baseline day"
+    },
+    {
+      "date": "2026-03-14",
+      "symptoms": {
+        "irritability": "moderate",
+        "anxiety": "moderate",
+        "crying": "none",
+        "bloating": "none",
+        "fatigue": "moderate",
+        "focus": "mild"
+      },
+      "disruption": 2,
+      "note": "Baseline day"
+    },
+    {
+      "date": "2026-03-15",
+      "symptoms": {
+        "irritability": "moderate",
+        "anxiety": "moderate",
+        "crying": "none",
+        "bloating": "none",
+        "fatigue": "moderate",
+        "focus": "mild"
+      },
+      "disruption": 2,
+      "note": "Baseline day"
+    },
+    {
+      "date": "2026-03-16",
+      "symptoms": {
+        "irritability": "moderate",
+        "anxiety": "moderate",
+        "crying": "none",
+        "bloating": "none",
+        "fatigue": "moderate",
+        "focus": "mild"
+      },
+      "disruption": 2,
+      "note": "Baseline day"
+    },
+    {
+      "date": "2026-03-17",
+      "symptoms": {
+        "irritability": "moderate",
+        "anxiety": "moderate",
+        "crying": "none",
+        "bloating": "none",
+        "fatigue": "moderate",
+        "focus": "mild"
+      },
+      "disruption": 2,
+      "note": "Baseline day"
+    },
+    {
+      "date": "2026-03-18",
+      "symptoms": {
+        "irritability": "moderate",
+        "anxiety": "moderate",
+        "crying": "none",
+        "bloating": "none",
+        "fatigue": "moderate",
+        "focus": "mild"
+      },
+      "disruption": 2,
+      "note": "Baseline day"
+    },
+    {
+      "date": "2026-03-19",
+      "symptoms": {
+        "irritability": "moderate",
+        "anxiety": "moderate",
+        "crying": "none",
+        "bloating": "none",
+        "fatigue": "moderate",
+        "focus": "mild"
+      },
+      "disruption": 2,
+      "note": "Baseline day"
+    },
+    {
+      "date": "2026-03-20",
+      "symptoms": {
+        "irritability": "moderate",
+        "anxiety": "moderate",
+        "crying": "none",
+        "bloating": "none",
+        "fatigue": "moderate",
+        "focus": "mild"
+      },
+      "disruption": 2,
+      "note": "Baseline day"
+    },
+    {
+      "date": "2026-03-21",
+      "symptoms": {
+        "irritability": "moderate",
+        "anxiety": "moderate",
+        "crying": "none",
+        "bloating": "none",
+        "fatigue": "moderate",
+        "focus": "mild"
+      },
+      "disruption": 2,
+      "note": "Baseline day"
+    },
+    {
+      "date": "2026-03-22",
+      "symptoms": {
+        "irritability": "moderate",
+        "anxiety": "moderate",
+        "crying": "none",
+        "bloating": "none",
+        "fatigue": "moderate",
+        "focus": "mild"
+      },
+      "disruption": 2,
+      "note": "Baseline day"
+    },
+    {
+      "date": "2026-03-23",
+      "symptoms": {
+        "irritability": "moderate",
+        "anxiety": "moderate",
+        "crying": "none",
+        "bloating": "none",
+        "fatigue": "moderate",
+        "focus": "mild"
+      },
+      "disruption": 2,
+      "note": "Baseline day"
+    },
+    {
+      "date": "2026-03-24",
+      "symptoms": {
+        "irritability": "severe",
+        "anxiety": "severe",
+        "crying": "moderate",
+        "bloating": "mild",
+        "fatigue": "severe",
+        "focus": "moderate"
+      },
+      "disruption": 2,
+      "note": "Baseline day"
+    },
+    {
+      "date": "2026-03-25",
+      "symptoms": {
+        "irritability": "severe",
+        "anxiety": "severe",
+        "crying": "moderate",
+        "bloating": "mild",
+        "fatigue": "severe",
+        "focus": "moderate"
+      },
+      "disruption": 5,
+      "note": "Tension rising before period"
+    },
+    {
+      "date": "2026-03-26",
+      "symptoms": {
+        "irritability": "severe",
+        "anxiety": "severe",
+        "crying": "moderate",
+        "bloating": "mild",
+        "fatigue": "severe",
+        "focus": "moderate"
+      },
+      "disruption": 5,
+      "note": "Tension rising before period"
+    },
+    {
+      "date": "2026-03-27",
+      "symptoms": {
+        "irritability": "severe",
+        "anxiety": "severe",
+        "crying": "moderate",
+        "bloating": "mild",
+        "fatigue": "severe",
+        "focus": "moderate"
+      },
+      "disruption": 5,
+      "note": "Tension rising before period"
+    },
+    {
+      "date": "2026-03-28",
+      "symptoms": {
+        "irritability": "severe",
+        "anxiety": "severe",
+        "crying": "moderate",
+        "bloating": "mild",
+        "fatigue": "severe",
+        "focus": "moderate"
+      },
+      "disruption": 5,
+      "note": "Tension rising before period"
+    },
+    {
+      "date": "2026-03-29",
+      "symptoms": {
+        "irritability": "severe",
+        "anxiety": "severe",
+        "crying": "moderate",
+        "bloating": "mild",
+        "fatigue": "severe",
+        "focus": "moderate"
+      },
+      "disruption": 6,
+      "note": "Hard pre-period day"
+    },
+    {
+      "date": "2026-03-30",
+      "symptoms": {
+        "irritability": "severe",
+        "anxiety": "severe",
+        "crying": "moderate",
+        "bloating": "mild",
+        "fatigue": "severe",
+        "focus": "moderate"
+      },
+      "disruption": 6,
+      "note": "Hard pre-period day"
+    },
+    {
+      "date": "2026-03-31",
+      "symptoms": {
+        "irritability": "severe",
+        "anxiety": "severe",
+        "crying": "moderate",
+        "bloating": "mild",
+        "fatigue": "severe",
+        "focus": "moderate"
+      },
+      "disruption": 6,
+      "note": "Hard pre-period day"
+    }
+  ],
+  "about": "Synthetic demo data for the Tideline PMDD log schema. Not a real person."
+}
